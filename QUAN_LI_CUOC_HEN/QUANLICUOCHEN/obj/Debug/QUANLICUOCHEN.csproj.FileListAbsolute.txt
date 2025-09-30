@@ -1,0 +1,8 @@
+C:\Users\duong\OneDrive\Desktop\Oop\QUAN_LI_CUOC_HEN\QUANLICUOCHEN\obj\Debug\QUANLICUOCHEN.csproj.AssemblyReference.cache
+C:\Users\duong\OneDrive\Desktop\Oop\QUAN_LI_CUOC_HEN\QUANLICUOCHEN\obj\Debug\QUANLICUOCHEN.csproj.CoreCompileInputs.cache
+C:\Users\duong\OneDrive\Desktop\Oop\QUAN_LI_CUOC_HEN\QUANLICUOCHEN\bin\Debug\QUANLICUOCHEN.exe.config
+C:\Users\duong\OneDrive\Desktop\Oop\QUAN_LI_CUOC_HEN\QUANLICUOCHEN\bin\Debug\QUANLICUOCHEN.exe
+C:\Users\duong\OneDrive\Desktop\Oop\QUAN_LI_CUOC_HEN\QUANLICUOCHEN\bin\Debug\QUANLICUOCHEN.pdb
+C:\Users\duong\OneDrive\Desktop\Oop\QUAN_LI_CUOC_HEN\QUANLICUOCHEN\obj\Debug\QUANLICUOCHEN.exe
+C:\Users\duong\OneDrive\Desktop\Oop\QUAN_LI_CUOC_HEN\QUANLICUOCHEN\obj\Debug\QUANLICUOCHEN.pdb
+C:\Users\duong\OneDrive\Desktop\Oop\QUAN_LI_CUOC_HEN\QUANLICUOCHEN\obj\Debug\QUANLICUOCHEN.exe.config
